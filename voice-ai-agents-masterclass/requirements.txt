@@ -1,0 +1,37 @@
+# Core dependencies for Voice AI Agents Masterclass
+
+# Speech-to-Text
+SpeechRecognition==3.10.0  # Free STT using Google Cloud Speech-to-Text (limited tier)
+faster-whisper==0.10.0     # OpenAI Whisper optimized for CPU/GPU - local model, no API key needed
+silero-vad==5.1            # Voice Activity Detection for detecting when user is speaking
+transformers==4.35.0       # Hugging Face library for LLMs and TTS models
+
+# Text-to-Speech
+pyttsx3==2.90              # Offline TTS - works anywhere, no internet needed
+edge-tts==6.1.17           # Microsoft Edge TTS - free high-quality voices (no API key)
+torch==2.1.0               # Deep learning framework (required for TTS models)
+torchaudio==2.1.0          # Audio processing library (needed for some TTS models)
+
+# Language Models & NLP
+torch==2.1.0               # Already listed above, but essential for LLMs
+transformers==4.35.0       # Already listed above
+
+# Audio Processing & UI
+librosa==0.10.0            # Audio feature extraction and manipulation
+pydub==0.25.1              # Audio file format conversion
+scipy==1.11.3              # Scientific computing (spectrograms, signal processing)
+numpy==1.24.3              # Numeric computing
+gradio==4.26.0             # Web UI framework for interactive demos
+
+# Jupyter & IPython
+ipython==8.17.2            # Interactive Python shell for notebooks
+notebook==7.0.5            # Jupyter Notebook server
+jupyter==1.0.0             # Jupyter meta-package
+ipywidgets==8.1.0          # Interactive widgets for notebooks
+
+# Utilities
+python-dotenv==1.0.0       # Load environment variables from .env file
+requests==2.31.0           # HTTP library for API calls (edge-tts uses this)
+
+# Optional: For microphone input if PyAudio has issues
+sounddevice==0.4.6         # Alternative to PyAudio for microphone input
